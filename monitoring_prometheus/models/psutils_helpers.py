@@ -29,10 +29,10 @@ def get_process_info():
                 else:
                     ProcessLabel = "other"
                 MEMORY_USAGE_VMS.labels(ProcessLabel, process.info["pid"]).set(
-                    process.info["memory_full_info"].rss // 1000000
+                    process.info["memory_full_info"].vms // 1000000
                 )
                 MEMORY_USAGE_RSS.labels(ProcessLabel, process.info["pid"]).set(
-                    process.info["memory_full_info"].vms // 1000000
+                    process.info["memory_full_info"].rss // 1000000
                 )
 
         except (psutil.NoSuchProcess, psutil.AccessDenied, psutil.ZombieProcess):

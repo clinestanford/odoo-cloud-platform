@@ -4,7 +4,7 @@
 
 {
     "name": "Monitoring: Prometheus Metrics",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "author": "Camptocamp,Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "category": "category",
@@ -16,7 +16,7 @@
     "website": "https://github.com/camptocamp/odoo-cloud-platform",
     "data": [],
     "external_dependencies": {
-        "python": ["prometheus_client"],
+        "python": ["prometheus_client", "psutil"],
     },
-    "installable": False,
+    "installable": True,
 }
